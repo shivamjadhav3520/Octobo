@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+title: "Octobo: Open-Source 3-Axis Cable-Driven Soft Robotic Arm"
+message: "If you build, modify, or reference Octobo in your coursework, project, or research, please cite this repository."
+type: software
+version: "1.0.0"
+date-released: "2026-12-21"
+license: MIT
+repository-code: "https://github.com/shivamjadhav3520/Octobo_Demo"
+authors:
+  - family-names: "Jadhav"
+    given-names: "Shivam"
+    affiliation: "Dept. of E&TC Engineering, Smt. Kashibai Navale College of Engineering (SKNCOE), Pune"
+  - family-names: "Dangare"
+    given-names: "Piyush"
+    affiliation: "Dept. of E&TC Engineering, Smt. Kashibai Navale College of Engineering (SKNCOE), Pune"
+  - family-names: "Badave"
+    given-names: "Govind"
+    affiliation: "Dept. of E&TC Engineering, Smt. Kashibai Navale College of Engineering (SKNCOE), Pune"
+keywords:
+  - soft-robotics
+  - continuum-robot
+  - cable-driven-manipulator
+  - logarithmic-spiral
+  - esp32
+  - tpu-3d-printing
+  - open-source-hardware
+url: "https://github.com/shivamjadhav3520/Octobo_Demo"
